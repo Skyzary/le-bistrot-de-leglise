@@ -1,23 +1,44 @@
 import React from 'react';
+import type { Metadata } from 'next';
 import { Header } from '@/components/organisms/Header';
 import { Footer } from '@/components/organisms/Footer';
+import styles from '@/styles/legal.module.scss';
+
+export const metadata: Metadata = {
+  title: "Gestion des Cookies | Le Bistrot de l'Église",
+  description: "Politique d'utilisation des cookies et traceurs sur le site Le Bistrot de l'Église.",
+  robots: {
+    index: false,
+    follow: true,
+  },
+};
 
 export default function CookiesPage() {
   return (
-    <main style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column', paddingTop: '64px' }}>
+    <main className={styles.main}>
       <Header />
-      <div style={{ maxWidth: '800px', margin: '0 auto', padding: '48px 16px', color: 'rgba(249, 246, 240, 0.8)', lineHeight: '1.6' }}>
-        <h1 style={{ fontFamily: 'var(--font-headline)', fontSize: '32px', color: 'var(--color-primary)', marginBottom: '24px' }}>Gestion des Cookies</h1>
-        
-        <p style={{ marginBottom: '16px' }}>Pour offrir les meilleures expériences, nous utilisons des technologies telles que les cookies pour stocker et/ou accéder aux informations des appareils. Le fait de consentir à ces technologies nous permettra de traiter des données telles que le comportement de navigation ou les ID uniques sur ce site.</p>
+      <div className={styles.content}>
+        <h1 className={styles.title}>Gestion des Cookies</h1>
 
-        <h2 style={{ color: 'var(--color-parchment)', marginTop: '24px', marginBottom: '8px' }}>Qu'est-ce qu'un cookie ?</h2>
-        <p>Un cookie est un fichier de petite taille, qui ne permet pas l’identification de l’utilisateur, mais qui enregistre des informations relatives à la navigation d’un ordinateur sur un site. Les données ainsi obtenues visent à faciliter la navigation ultérieure sur le site, et ont également vocation à permettre diverses mesures de fréquentation.</p>
+        <h2 className={styles.heading}>Cookies utilisés sur ce site</h2>
+        <p>
+          Le site <strong>lebistrotdeleglise.fr</strong> n&apos;utilise aucun cookie publicitaire, ni aucun outil de suivi ou d&apos;analyse d&apos;audience (analytics) nécessitant un consentement préalable.
+        </p>
+        <p className={styles.paragraphSpaced}>
+          Nous utilisons uniquement le stockage technique local du navigateur (<code>sessionStorage</code>) afin de pré-remplir temporairement votre formulaire de réservation lorsque vous sélectionnez un plat ou un accord mets et vins. Ces données ne quittent pas votre appareil et sont automatiquement effacées à la fermeture de l&apos;onglet.
+        </p>
 
-        <h2 style={{ color: 'var(--color-parchment)', marginTop: '24px', marginBottom: '8px' }}>Refus d'installation</h2>
-        <p>Le refus d’installation d’un cookie peut entraîner l’impossibilité d’accéder à certains services. L’utilisateur peut toutefois configurer son ordinateur pour refuser l’installation des cookies dans les paramètres de son navigateur (Chrome, Firefox, Safari, Edge, etc.).</p>
+        <h2 className={styles.heading}>Contenus tiers (Google Maps)</h2>
+        <p>
+          La carte interactive Google Maps permettant de localiser le restaurant n&apos;est pas chargée automatiquement. Elle s&apos;affiche uniquement si vous cliquez volontairement sur le bouton « Afficher la carte Google Maps ». Ce chargement peut entraîner le dépôt de cookies par Google conformément à sa propre politique de confidentialité.
+        </p>
+
+        <h2 className={styles.heading}>Paramétrage de votre navigateur</h2>
+        <p>
+          Vous pouvez à tout moment configurer votre navigateur (Chrome, Firefox, Safari, Edge, etc.) pour bloquer ou supprimer les cookies enregistrés sur votre appareil.
+        </p>
       </div>
-      <div style={{ marginTop: 'auto' }}>
+      <div className={styles.footerWrapper}>
         <Footer />
       </div>
     </main>

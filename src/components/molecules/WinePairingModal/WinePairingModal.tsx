@@ -180,6 +180,10 @@ export const WinePairingModal: React.FC<WinePairingModalProps> = ({
               <span>Réserver pour déguster ce plat</span>
             </button>
           </div>
+
+          <p className={styles.alcoholNotice}>
+            L&apos;abus d&apos;alcool est dangereux pour la santé, à consommer avec modération.
+          </p>
         </motion.div>
       </motion.div>
     </AnimatePresence>,

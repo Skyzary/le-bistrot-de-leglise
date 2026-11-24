@@ -179,6 +179,15 @@ export default function MenuPage() {
             <button onClick={() => setSearchQuery('')} className={styles.resetButton}>Réinitialiser la recherche</button>
           </div>
         )}
+
+        <div className={styles.legalNotice}>
+          <p>
+            Prix nets en euros, TVA et service compris. Liste des 14 allergènes majeurs disponible sur simple demande auprès de notre équipe.
+          </p>
+          <p>
+            L&apos;abus d&apos;alcool est dangereux pour la santé, à consommer avec modération.
+          </p>
+        </div>
       </div>
 
       {selectedPairing && (

@@ -434,6 +434,13 @@ export const ReservationBlock = () => {
             <p className={styles.footerNote}>
               Confirmation immédiate par SMS ou appel du bistrot.
             </p>
+            <p className={styles.rgpdNote}>
+              Vos données sont utilisées uniquement pour traiter votre réservation par SASU ST JACQUES. Pour en savoir plus sur vos droits (RGPD &amp; Bloctel), consultez notre{" "}
+              <a href="/politique-de-confidentialite">
+                Politique de Confidentialité
+              </a>
+              .
+            </p>
           </form>
         )}
       </div>

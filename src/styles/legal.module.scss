@@ -1,0 +1,50 @@
+@use '@/styles/vars.scss' as *;
+
+.main {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding-top: 64px;
+}
+
+.content {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 48px 16px;
+  color: rgba(249, 246, 240, 0.8);
+  line-height: 1.6;
+}
+
+.title {
+  font-family: var(--font-headline);
+  font-size: 32px;
+  color: var(--color-primary);
+  margin-bottom: 24px;
+}
+
+.heading {
+  color: var(--color-parchment);
+  margin-top: 24px;
+  margin-bottom: 8px;
+}
+
+.paragraphSpaced {
+  margin-top: 12px;
+}
+
+.paragraphSmallSpaced {
+  margin-top: 8px;
+}
+
+.list {
+  margin-top: 8px;
+  padding-left: 20px;
+}
+
+.link {
+  color: var(--color-primary);
+}
+
+.footerWrapper {
+  margin-top: auto;
+}

@@ -1,27 +1,75 @@
 import React from 'react';
+import type { Metadata } from 'next';
 import { Header } from '@/components/organisms/Header';
 import { Footer } from '@/components/organisms/Footer';
+import styles from '@/styles/legal.module.scss';
+
+export const metadata: Metadata = {
+  title: "Politique de Confidentialité | Le Bistrot de l'Église",
+  description: "Politique de confidentialité et protection des données personnelles (RGPD) du site Le Bistrot de l'Église.",
+  robots: {
+    index: false,
+    follow: true,
+  },
+};
 
 export default function PolitiqueConfidentialite() {
   return (
-    <main style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column', paddingTop: '64px' }}>
+    <main className={styles.main}>
       <Header />
-      <div style={{ maxWidth: '800px', margin: '0 auto', padding: '48px 16px', color: 'rgba(249, 246, 240, 0.8)', lineHeight: '1.6' }}>
-        <h1 style={{ fontFamily: 'var(--font-headline)', fontSize: '32px', color: 'var(--color-primary)', marginBottom: '24px' }}>Politique de Confidentialité</h1>
-        
-        <h2 style={{ color: 'var(--color-parchment)', marginTop: '24px', marginBottom: '8px' }}>Qui sommes-nous ?</h2>
-        <p>L’adresse de notre site Web est : https://lebistrotdeleglise.fr<br/>Email : contact@lebistrotdeleglise.fr<br/>Téléphone : 04 34 11 75 85</p>
+      <div className={styles.content}>
+        <h1 className={styles.title}>Politique de Confidentialité</h1>
 
-        <h2 style={{ color: 'var(--color-parchment)', marginTop: '24px', marginBottom: '8px' }}>Utilisation des données personnelles collectées</h2>
-        <p>En tout état de cause lebistrotdeleglise.fr ne collecte des informations personnelles relatives à l’utilisateur que pour le besoin de certains services proposés par le site (ex: formulaire de contact). L’utilisateur fournit ces informations en toute connaissance de cause, notamment lorsqu’il procède par lui-même à leur saisie.</p>
+        <h2 className={styles.heading}>Responsable de traitement</h2>
+        <p>
+          Le responsable du traitement des données personnelles collectées sur le site <strong>https://lebistrotdeleglise.fr</strong> est la société <strong>ST JACQUES</strong> (SASU, SIREN 922 315 874), exploitant l&apos;enseigne <strong>Le Bistrot de l&apos;Église</strong>, située au 4 place du 11 novembre 1918, 34690 Fabrègues.<br />
+          Email : <a href="mailto:contact@lebistrotdeleglise.fr" className={styles.link}>contact@lebistrotdeleglise.fr</a><br />
+          Téléphone : <a href="tel:0434117585" className={styles.link}>04 34 11 75 85</a>
+        </p>
 
-        <h2 style={{ color: 'var(--color-parchment)', marginTop: '24px', marginBottom: '8px' }}>Durées de stockage de vos données</h2>
-        <p>Vos informations personnelles sont conservées uniquement pour le temps correspondant à la finalité de la collecte qui ne saurait excéder 36 mois.</p>
+        <h2 className={styles.heading}>Données collectées et finalités</h2>
+        <p>
+          Nous collectons uniquement les données personnelles strictement nécessaires au traitement de vos demandes de réservation de table (nom, numéro de téléphone, adresse e-mail, date, heure, nombre de couverts et éventuelles demandes particulières telles que des allergies alimentaires). Ces données sont traitées sur la base de l&apos;exécution de mesures précontractuelles liées à votre réservation. Elles ne sont jamais vendues ni cédées à des tiers à des fins commerciales.
+        </p>
 
-        <h2 style={{ color: 'var(--color-parchment)', marginTop: '24px', marginBottom: '8px' }}>Les droits que vous avez sur vos données</h2>
-        <p>Vous pouvez demander l’effacement des données personnelles vous concernant. Cela ne prend pas en compte les données stockées à des fins administratives, légales ou pour des raisons de sécurité. Vous disposez à tout moment d’un droit d’accès, de modification, de rectification et d’effacement de vos données personnelles.</p>
+        <h2 className={styles.heading}>Sous-traitants et transferts hors Union Européenne</h2>
+        <p>
+          Pour assurer le fonctionnement du site et l&apos;envoi des notifications de réservation, nous faisons appel aux prestataires techniques suivants :
+        </p>
+        <ul className={styles.list}>
+          <li><strong>Netlify, Inc.</strong> (États-Unis) : hébergement du site web.</li>
+          <li><strong>Resend, Inc.</strong> (États-Unis) : acheminement des e-mails de demande de réservation.</li>
+        </ul>
+        <p className={styles.paragraphSmallSpaced}>
+          Ces transferts sont encadrés par des garanties appropriées conformément au RGPD (Clauses Contractuelles Types de la Commission européenne).
+        </p>
+
+        <h2 className={styles.heading}>Durée de conservation</h2>
+        <p>
+          Vos données personnelles sont conservées uniquement pour la durée nécessaire à la gestion de votre réservation et de la relation client, et au maximum pendant 36 mois à compter de votre dernier contact.
+        </p>
+
+        <h2 className={styles.heading}>Vos droits (RGPD &amp; Bloctel)</h2>
+        <p>
+          Conformément au Règlement Général sur la Protection des Données (RGPD) et à la loi Informatique et Libertés, vous disposez d&apos;un droit d&apos;accès, de rectification, d&apos;effacement, de limitation et d&apos;opposition au traitement de vos données personnelles. Pour exercer ces droits, contactez-nous à{' '}
+          <a href="mailto:contact@lebistrotdeleglise.fr" className={styles.link}>
+            contact@lebistrotdeleglise.fr
+          </a>.
+        </p>
+        <p className={styles.paragraphSpaced}>
+          Si vous estimez que vos droits ne sont pas respectés, vous pouvez introduire une réclamation auprès de la <strong>CNIL</strong> (Commission Nationale de l&apos;Informatique et des Libertés) sur{' '}
+          <a href="https://www.cnil.fr" target="_blank" rel="noopener noreferrer" className={styles.link}>
+            www.cnil.fr
+          </a>.
+        </p>
+        <p className={styles.paragraphSpaced}>
+          Conformément à l&apos;article L.223-2 du Code de la consommation, vous avez également le droit de vous inscrire gratuitement sur la liste d&apos;opposition au démarchage téléphonique <strong>Bloctel</strong> sur{' '}
+          <a href="https://www.bloctel.gouv.fr" target="_blank" rel="noopener noreferrer" className={styles.link}>
+            www.bloctel.gouv.fr
+          </a>.
+        </p>
       </div>
-      <div style={{ marginTop: 'auto' }}>
+      <div className={styles.footerWrapper}>
         <Footer />
       </div>
     </main>
