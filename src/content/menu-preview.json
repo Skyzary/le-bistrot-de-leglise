@@ -1,38 +1,99 @@
 {
   "sections": [
     {
-      "title": "Les plats de saison",
+      "title": "Plat du Jour & Spécialité",
       "items": [
         {
-          "name": "Cassoulet confit de canard, lard et saucisse de Toulouse",
-          "price": "21.50 €"
+          "name": "Plat du Jour",
+          "price": "10.00 €",
+          "desc": "Midi uniquement (Lundi au vendredi)"
         },
         {
-          "name": "Parmentier de boudin noir",
-          "price": "19.50 €"
+          "name": "Formule (Plat du Jour + Entrée)",
+          "price": "12.00 €",
+          "desc": "Œuf mayonnaise • Terrine de chasse • Petite salade"
         },
         {
-          "name": "Bœuf bourguignon",
-          "price": "19.50 €"
+          "name": "Cuisses de grenouilles (Spécialité)",
+          "price": "17.50 €"
+        },
+        {
+          "name": "Menu enfant (jusqu'à 6 ans)",
+          "price": "Offert",
+          "desc": "Le mercredi et les week-ends"
         }
       ]
     },
     {
-      "title": "Nos incontournables",
+      "title": "Nos Menus de la Semaine",
       "items": [
         {
-          "name": "Magret de canard 300/350g",
-          "price": "23.90 €"
+          "name": "Lundi : Demi coquelet frites fraîches",
+          "price": "10.00 €"
         },
         {
-          "name": "Bourride de poisson et ses filets",
-          "price": "25.00 €",
-          "desc": "Gratinés de rouille maison"
+          "name": "Mardi : Couscous poulet / merguez",
+          "price": "10.00 €"
         },
         {
-          "name": "Le BISTROT'S Burger",
-          "price": "21.00 €",
-          "desc": "Viandard + 2 tranches St Nectaire"
+          "name": "Mercredi : Pâtes au pesto filet de Volaille",
+          "price": "10.00 €"
+        },
+        {
+          "name": "Jeudi : Jarret de Porc caramélisé, haricots coco",
+          "price": "10.00 €"
+        },
+        {
+          "name": "Vendredi : Paëlla",
+          "price": "10.00 €"
+        }
+      ]
+    },
+    {
+      "title": "À la Carte",
+      "items": [
+        {
+          "name": "Pièce du boucher (180g)",
+          "price": "13.00 €"
+        },
+        {
+          "name": "Entrecôte",
+          "price": "19.50 €"
+        },
+        {
+          "name": "Camembert rôti, charcuterie et salade",
+          "price": "15.00 €"
+        },
+        {
+          "name": "Lamelles de Seiches persillées",
+          "price": "13.00 €"
+        },
+        {
+          "name": "Gambas (4 pièces / 8 pièces)",
+          "price": "15.00 € / 21.00 €"
+        }
+      ]
+    },
+    {
+      "title": "Samedi & Dimanche",
+      "items": [
+        {
+          "name": "Mix grill 3 viandes",
+          "price": "17.50 €",
+          "desc": "Brochette poulet mariné, Pièce du boucher, Rognon • Frites ou gratins de pommes de terre"
+        },
+        {
+          "name": "Mix grill 3 viandes — À volonté",
+          "price": "26.00 €",
+          "desc": "Accompagnements : Frites ou gratins de pommes de terre"
+        },
+        {
+          "name": "Rognon de veau",
+          "price": "14.00 €"
+        },
+        {
+          "name": "Salade Repas",
+          "price": "12.00 €"
         }
       ]
     }

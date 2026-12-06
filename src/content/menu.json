@@ -1,39 +1,117 @@
 {
   "categories": [
     {
-      "category": "Formule du jour",
+      "category": "Plat du Jour",
       "desc": "Midi uniquement (Lundi au vendredi)",
       "items": [
         {
-          "name": "Plat du jour",
-          "price": "11.90 €"
+          "name": "Plat du Jour",
+          "price": "10.00 €"
         },
         {
-          "name": "Entrée Plat ou Plat Dessert",
-          "price": "15.90 €"
-        },
-        {
-          "name": "Entrée Plat Dessert",
-          "price": "18.90 €"
+          "name": "Formule",
+          "price": "12.00 €",
+          "desc": "Entrée en plus à choisir entre : Œuf mayonnaise • Terrine de chasse • Petite salade"
         }
       ]
     },
     {
-      "category": "Midi uniquement (Lundi au vendredi)",
+      "category": "Nos Menus de la Semaine",
+      "desc": "Le plat du jour du lundi au vendredi (10 € ou Formule 12 €)",
       "items": [
         {
-          "name": "Cuisse de poulet 240g",
-          "price": "9.50 €",
-          "desc": "Frites fraîches"
+          "name": "Lundi : Demi coquelet frites fraîches",
+          "price": "10.00 €"
         },
         {
-          "name": "Formule",
-          "price": "10.50 €",
-          "desc": "Quiche + salade"
+          "name": "Mardi : Couscous poulet / merguez",
+          "price": "10.00 €"
         },
         {
-          "name": "Plat du jour",
-          "price": "11.90 €"
+          "name": "Mercredi : Pâtes au pesto filet de Volaille",
+          "price": "10.00 €"
+        },
+        {
+          "name": "Jeudi : Jarret de Porc caramélisé, haricots coco",
+          "price": "10.00 €"
+        },
+        {
+          "name": "Vendredi : Paëlla",
+          "price": "10.00 €"
+        }
+      ]
+    },
+    {
+      "category": "Spécialité",
+      "items": [
+        {
+          "name": "Cuisses de grenouilles",
+          "price": "17.50 €"
+        }
+      ]
+    },
+    {
+      "category": "À la Carte",
+      "items": [
+        {
+          "name": "Pièce du boucher (180g)",
+          "price": "13.00 €"
+        },
+        {
+          "name": "Burger du moment",
+          "price": "13.00 €"
+        },
+        {
+          "name": "Entrecôte",
+          "price": "19.50 €"
+        },
+        {
+          "name": "Demi camembert rôti et salade",
+          "price": "9.00 €"
+        },
+        {
+          "name": "Camembert rôti et salade",
+          "price": "13.00 €"
+        },
+        {
+          "name": "Camembert rôti, charcuterie et salade",
+          "price": "15.00 €"
+        },
+        {
+          "name": "Lamelles de Seiches persillées",
+          "price": "13.00 €"
+        },
+        {
+          "name": "Gambas (4 pièces)",
+          "price": "15.00 €"
+        },
+        {
+          "name": "Gambas (8 pièces)",
+          "price": "21.00 €"
+        },
+        {
+          "name": "Rognon de veau",
+          "price": "14.00 €"
+        },
+        {
+          "name": "Salade Repas",
+          "price": "12.00 €"
+        }
+      ]
+    },
+    {
+      "category": "Samedi et Dimanche",
+      "desc": "Accompagnements : Frites ou gratins de pommes de terre",
+      "items": [
+        {
+          "name": "Mix grill 3 viandes",
+          "price": "17.50 €",
+          "desc": "Brochette poulet mariné • Pièce du boucher • Rognon"
+        },
+        {
+          "name": "Mix grill 3 viandes — À volonté",
+          "price": "26.00 €",
+          "desc": "Brochette poulet mariné • Pièce du boucher • Rognon"
         }
       ]
     },
@@ -244,6 +322,11 @@
     {
       "category": "Menu enfant",
       "items": [
+        {
+          "name": "Menu enfant (jusqu'à 6 ans)",
+          "price": "Offert",
+          "desc": "Offert le mercredi et les week-ends"
+        },
         {
           "name": "Menu enfant",
           "price": "9.90 €",
