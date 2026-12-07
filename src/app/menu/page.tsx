@@ -10,7 +10,7 @@ import Link from 'next/link';
 import { ScrollReveal } from '@/components/atoms/ScrollReveal';
 import { getWinePairingForDish, WinePairing } from '@/data/winePairings';
 import { triggerHaptic } from '@/utils/haptics';
-import { fullMenuData as menuData, themeData } from '@/config/data';
+import { fullMenuData as menuData, rouletteData, themeData } from '@/config/data';
 
 const WinePairingModal = dynamic(
   () => import('@/components/molecules/WinePairingModal').then((mod) => mod.WinePairingModal),
@@ -91,22 +91,24 @@ export default function MenuPage() {
             ? 'Découvrez notre sélection chaleureuse de plats faits maison pour les fêtes ✨'
             : 'Découvrez notre sélection de plats faits maison'}
         </p>
-        <div>
-          <button
-            type="button"
-            className={styles.rouletteBannerBtn}
-            onClick={handleOpenRoulette}
-          >
-            <Dices size={17} />
-            <span>
-              {themeData.mode === 'noel'
-                ? '🎁 La Roulette de Noël du Chef'
-                : themeData.mode === 'halloween'
-                  ? '😈 La Roulette du Diablotin'
-                  : 'Indécis ? La Roulette du Chef'}
-            </span>
-          </button>
-        </div>
+        {rouletteData.enabled && (
+          <div>
+            <button
+              type="button"
+              className={styles.rouletteBannerBtn}
+              onClick={handleOpenRoulette}
+            >
+              <Dices size={17} />
+              <span>
+                {themeData.mode === 'noel'
+                  ? '🎁 La Roulette de Noël du Chef'
+                  : themeData.mode === 'halloween'
+                    ? '😈 La Roulette du Diablotin'
+                    : 'Indécis ? La Roulette du Chef'}
+              </span>
+            </button>
+          </div>
+        )}
       </div>
 
       <div className={styles.stickyControls}>
@@ -197,7 +199,7 @@ export default function MenuPage() {
         />
       )}
 
-      {isRouletteOpen && (
+      {rouletteData.enabled && isRouletteOpen && (
         <ChefRouletteModal
           isOpen={isRouletteOpen}
           onClose={handleCloseRoulette}

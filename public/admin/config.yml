@@ -23,6 +23,16 @@ collections:
             default: false
             hint: "Si activé, le site est temporairement désactivé et affiche un message de maintenance aux visiteurs."
 
+      - file: "src/content/roulette.json"
+        label: "La Roulette du Chef"
+        name: "roulette"
+        fields:
+          - label: "Activer la Roulette du Chef"
+            name: "enabled"
+            widget: "boolean"
+            default: true
+            hint: "Si désactivé, le bouton de la Roulette du Chef est masqué sur la page d'accueil et la page carte."
+
       - file: "src/content/theme.json"
         label: "Thème Saisonnier (Ambiance du Site)"
         name: "theme"

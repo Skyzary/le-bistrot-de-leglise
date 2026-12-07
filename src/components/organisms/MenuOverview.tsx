@@ -7,7 +7,7 @@ import { Button } from '@/components/atoms/Button';
 import { Wine, Dices } from 'lucide-react';
 import { getWinePairingForDish, WinePairing } from '@/data/winePairings';
 import { triggerHaptic } from '@/utils/haptics';
-import { menuSectionsPreview as menuSections, themeData } from '@/config/data';
+import { menuSectionsPreview as menuSections, rouletteData, themeData } from '@/config/data';
 
 const WinePairingModal = dynamic(
   () => import('@/components/molecules/WinePairingModal').then((mod) => mod.WinePairingModal),
@@ -102,20 +102,22 @@ export const MenuOverview = () => {
         </div>
         
         <div className={styles.action}>
-          <button
-            type="button"
-            className={styles.rouletteTriggerBtn}
-            onClick={handleOpenRoulette}
-          >
-            <Dices size={18} />
-            <span>
-              {themeData.mode === 'halloween'
-                ? '😈 La Roulette du Diablotin'
-                : themeData.mode === 'noel'
-                  ? '🎁 La Roulette de Noël du Chef'
-                  : 'Indécis ? La Roulette du Chef'}
-            </span>
-          </button>
+          {rouletteData.enabled && (
+            <button
+              type="button"
+              className={styles.rouletteTriggerBtn}
+              onClick={handleOpenRoulette}
+            >
+              <Dices size={18} />
+              <span>
+                {themeData.mode === 'halloween'
+                  ? '😈 La Roulette du Diablotin'
+                  : themeData.mode === 'noel'
+                    ? '🎁 La Roulette de Noël du Chef'
+                    : 'Indécis ? La Roulette du Chef'}
+              </span>
+            </button>
+          )}
           <Button variant="secondary" href="/menu">Voir la carte complète</Button>
         </div>
       </div>
@@ -127,7 +129,7 @@ export const MenuOverview = () => {
         />
       )}
 
-      {isRouletteOpen && (
+      {rouletteData.enabled && isRouletteOpen && (
         <ChefRouletteModal
           isOpen={isRouletteOpen}
           onClose={handleCloseRoulette}
