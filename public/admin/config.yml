@@ -13,6 +13,16 @@ collections:
   - name: "settings"
     label: "Paramètres"
     files:
+      - file: "src/content/maintenance.json"
+        label: "Mode Maintenance"
+        name: "maintenance"
+        fields:
+          - label: "Activer le mode maintenance"
+            name: "maintenance"
+            widget: "boolean"
+            default: false
+            hint: "Si activé, le site est temporairement désactivé et affiche un message de maintenance aux visiteurs."
+
       - file: "src/content/theme.json"
         label: "Thème Saisonnier (Ambiance du Site)"
         name: "theme"

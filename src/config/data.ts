@@ -5,6 +5,7 @@ import reviewsJson from '../content/reviews.json';
 import galleryJson from '../content/gallery.json';
 import eventsJson from '../content/events.json';
 import themeJson from '../content/theme.json';
+import maintenanceJson from '../content/maintenance.json';
 
 export type ThemeMode = 'classic' | 'halloween' | 'noel';
 
@@ -16,6 +17,10 @@ export interface BistrotEvent {
   description: string;
   image?: string;
 }
+
+export const maintenanceData = {
+  maintenance: Boolean(maintenanceJson.maintenance),
+};
 
 export const themeData: { mode: ThemeMode } = {
   mode: (themeJson.mode as ThemeMode) || 'classic',

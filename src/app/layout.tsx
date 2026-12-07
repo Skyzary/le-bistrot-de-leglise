@@ -4,7 +4,8 @@ import dynamic from 'next/dynamic';
 import '@/styles/globals.scss';
 import { SmoothScroll } from '@/components/atoms/SmoothScroll';
 import { SeasonalDecorations } from '@/components/atoms/SeasonalDecorations';
-import { themeData } from '@/config/data';
+import { MaintenanceScreen } from '@/components/organisms/MaintenanceScreen';
+import { maintenanceData, themeData } from '@/config/data';
 
 const ReservationChatWidget = dynamic(
   () => import('@/components/organisms/ReservationChatWidget').then((mod) => mod.ReservationChatWidget)
@@ -70,12 +71,18 @@ export default function RootLayout({
         <Script src="https://identity.netlify.com/v1/netlify-identity-widget.js" strategy="afterInteractive" />
       </head>
       <body className={`${playfair.variable} ${jakarta.variable}`}>
-        <ScrollProgressBar />
-        <SeasonalDecorations />
-        <SmoothScroll>
-          {children}
-        </SmoothScroll>
-        <ReservationChatWidget />
+        {maintenanceData.maintenance ? (
+          <MaintenanceScreen />
+        ) : (
+          <>
+            <ScrollProgressBar />
+            <SeasonalDecorations />
+            <SmoothScroll>
+              {children}
+            </SmoothScroll>
+            <ReservationChatWidget />
+          </>
+        )}
         <Script id="netlify-identity-redirect" strategy="afterInteractive">
           {`
             if (window.netlifyIdentity) {
