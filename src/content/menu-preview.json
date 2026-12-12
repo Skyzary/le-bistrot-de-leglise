@@ -19,8 +19,13 @@
         },
         {
           "name": "Menu enfant (jusqu'à 6 ans)",
-          "price": "Offert",
-          "desc": "Le mercredi et les week-ends"
+          "price": "Gratuit",
+          "desc": "Offert le mercredi et le week-end • Nuggets ou Steak frites, glace et sirop"
+        },
+        {
+          "name": "Menu enfant",
+          "price": "9.90 €",
+          "desc": "Nuggets ou Steak frites • Glace et sirop"
         }
       ]
     },
@@ -61,6 +66,14 @@
           "price": "19.50 €"
         },
         {
+          "name": "Demi camembert rôti et salade",
+          "price": "9.00 €"
+        },
+        {
+          "name": "Camembert rôti et salade",
+          "price": "13.00 €"
+        },
+        {
           "name": "Camembert rôti, charcuterie et salade",
           "price": "15.00 €"
         },
@@ -71,6 +84,14 @@
         {
           "name": "Gambas (4 pièces / 8 pièces)",
           "price": "15.00 € / 21.00 €"
+        },
+        {
+          "name": "Rognon de veau",
+          "price": "14.00 €"
+        },
+        {
+          "name": "Salade Repas",
+          "price": "12.00 €"
         }
       ]
     },
@@ -86,14 +107,6 @@
           "name": "Mix grill 3 viandes — À volonté",
           "price": "26.00 €",
           "desc": "Accompagnements : Frites ou gratins de pommes de terre"
-        },
-        {
-          "name": "Rognon de veau",
-          "price": "14.00 €"
-        },
-        {
-          "name": "Salade Repas",
-          "price": "12.00 €"
         }
       ]
     }

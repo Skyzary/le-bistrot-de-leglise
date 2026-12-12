@@ -67,9 +67,6 @@ export default function RootLayout({
 }) {
   return (
     <html lang="fr" data-theme={themeData.mode}>
-      <head>
-        <Script src="https://identity.netlify.com/v1/netlify-identity-widget.js" strategy="afterInteractive" />
-      </head>
       <body className={`${playfair.variable} ${jakarta.variable}`}>
         {maintenanceData.maintenance ? (
           <MaintenanceScreen />
@@ -83,16 +80,24 @@ export default function RootLayout({
             <ReservationChatWidget />
           </>
         )}
-        <Script id="netlify-identity-redirect" strategy="afterInteractive">
+        <Script id="netlify-identity-lazy" strategy="lazyOnload">
           {`
-            if (window.netlifyIdentity) {
-              window.netlifyIdentity.on("init", user => {
-                if (!user) {
-                  window.netlifyIdentity.on("login", () => {
-                    document.location.href = "/admin/";
+            if (/(invite_token|recovery_token|confirmation_token|access_token)=/.test(window.location.hash)) {
+              var s = document.createElement("script");
+              s.src = "https://identity.netlify.com/v1/netlify-identity-widget.js";
+              s.async = true;
+              s.onload = function () {
+                if (window.netlifyIdentity) {
+                  window.netlifyIdentity.on("init", function (user) {
+                    if (!user) {
+                      window.netlifyIdentity.on("login", function () {
+                        document.location.href = "/admin/";
+                      });
+                    }
                   });
                 }
-              });
+              };
+              document.head.appendChild(s);
             }
           `}
         </Script>

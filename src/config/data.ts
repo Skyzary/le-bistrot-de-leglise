@@ -6,6 +6,7 @@ import galleryJson from '../content/gallery.json';
 import eventsJson from '../content/events.json';
 import themeJson from '../content/theme.json';
 import maintenanceJson from '../content/maintenance.json';
+import rouletteJson from '../content/roulette.json';
 
 export type ThemeMode = 'classic' | 'halloween' | 'noel';
 
@@ -20,6 +21,10 @@ export interface BistrotEvent {
 
 export const maintenanceData = {
   maintenance: Boolean(maintenanceJson.maintenance),
+};
+
+export const rouletteData = {
+  enabled: rouletteJson.enabled ?? true,
 };
 
 export const themeData: { mode: ThemeMode } = {
