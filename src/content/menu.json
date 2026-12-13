@@ -47,6 +47,10 @@
         {
           "name": "Cuisses de grenouilles",
           "price": "17.50 €"
+        },
+        {
+          "name": "Suggestions du chef hebdomadaire",
+          "price": "19.50 €"
         }
       ]
     },
