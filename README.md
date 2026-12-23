@@ -4,6 +4,8 @@ Site web et moteur de réservation en production pour un restaurant à Fabrègue
 
 **Site en ligne : https://lebistrotdeleglise.fr**
 
+**Performance : 100/100 sur mobile et desktop (PageSpeed Insights, décembre 2026), LCP 1,5 s sur mobile.**
+
 ## Fonctionnalités
 
 - Réservation en plusieurs étapes, avec export calendrier (.ics / Google Calendar)
